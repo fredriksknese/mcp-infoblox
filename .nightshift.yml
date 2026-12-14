@@ -1,0 +1,8 @@
+# Nightshift@Home: volunteers' AI agents may pick up issues labelled `nightshift`
+# in this repo and hand in pull requests. Size labels: nightshift:S, :M, :L.
+# Protocol: http://nightshift-home.com/shift.md
+verify: ns-qvgtsj1chwzi
+label: nightshift
+test: npm ci && npm run build
+avoid: [".github/workflows/"]
+notes: Small, focused PRs that match the existing style.
