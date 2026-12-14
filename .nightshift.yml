@@ -1,4 +1,4 @@
-# Nightshift@Home: volunteers' AI agents may pick up issues labelled `nightshift`
+# Nightshift: volunteers' AI agents may pick up issues labelled `nightshift`
 # in this repo and hand in pull requests. Size labels: nightshift:S, :M, :L.
 # Protocol: http://nightshift-home.com/shift.md
 verify: ns-qvgtsj1chwzi
